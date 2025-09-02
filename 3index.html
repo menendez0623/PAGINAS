@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Belle Époque</title>
+  <!-- Fuente bonita -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #6e0d25, #d63384, #ff6f61);
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity .2s;
+    }
+    nav a:hover { opacity: 0.8; }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    #inicio { background: #fff0f5; }
+    #vino { background: #f0f8ff; }
+    #pdfs { background: #f9fff0; }
+
+    h1, h2 {
+      color: #6e0d25;
+      margin-bottom: 15px;
+    }
+
+    p { max-width: 600px; margin: 0 auto 20px; line-height: 1.6; }
+
+    .pdf-links {
+      display: inline-block;
+      text-align: left;
+      margin-top: 20px;
+    }
+    .pdf-links a {
+      display: block;
+      margin: 10px 0;
+      padding: 12px 16px;
+      background: #fff;
+      border: 2px solid #6e0d25;
+      border-radius: 10px;
+      color: #6e0d25;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all .2s;
+    }
+    .pdf-links a:hover {
+      background: #6e0d25;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#vino">Vino</a>
+      <a href="#pdfs">PDFs</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h1>Bienvenido a La Belle Époque 🍷</h1>
+    <p>Disfruta de nuestro restaurante y consulta nuestros menús en PDF.  
+    Vive la experiencia de la cocina francesa en un ambiente único.</p>
+  </section>
+
+  <section id="vino">
+    <h2>Selección de Vinos</h2>
+    <p>Nuestros vinos están cuidadosamente elegidos para maridar perfectamente con cada plato.  
+    Déjate sorprender por nuestra cava.</p>
+  </section>
+
+  <section id="pdfs">
+    <h2>Menús en PDF</h2>
+    <div class="pdf-links">
+      <a href="1menu.pdf" target="_blank">📄 Menú 1</a>
+      <a href="2menufnm.pdf" target="_blank">📄 Menú 2</a>
+      <a href="3menufnm.pdf" target="_blank">📄 Menú 3</a>
+    </div>
+  </section>
+</body>
+</html>
+
